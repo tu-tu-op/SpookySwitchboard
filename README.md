@@ -36,3 +36,7 @@ npm run package
 
 `src/domain/` holds the matching and consent rules. `src/server/` applies those rules inside each write transaction. `backend/routes.py` uses the Gateway's authenticated human principal and returns only the current viewer's data. The `.kiro/` directory contains the original spec, steering, and test hook plus the Crew cutover notes.
 
+## License
+
+Released under the [MIT License](LICENSE).
+
