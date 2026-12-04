@@ -36,6 +36,12 @@ npm run package
 
 `src/domain/` holds the matching and consent rules. `src/server/` applies those rules inside each write transaction. `backend/routes.py` uses the Gateway's authenticated human principal and returns only the current viewer's data. The `.kiro/` directory contains the original spec, steering, and test hook plus the Crew cutover notes.
 
+## How I used Kiro
+
+- **Kiro agent chat and specs.** I used Kiro to turn the idea into requirements, a design, and tasks. The spec defines how skill, availability, and Focus determine who can help. I used those requirements to write Vitest cases for matching and invitation consent. [Kiro spec](.kiro/specs/haunted-switchboard/)
+- **Kiro steering and hooks.** Steering gave each short session a routine for reading the spec, running checks, and recording the next action in `HANDOFF.md`. A `PostFileSave` hook is configured to run `npm test` on TypeScript source saves. All 58 tests passed in the release check. [Steering](.kiro/steering/session-protocol.md) · [Test hook](.kiro/hooks/test-on-save.json)
+- **Kiro Crew and App Kit.** The app manifest registers a dashboard page and an app-scoped API. Crew supplies each member’s verified identity to the Gateway, where Switchboard checks invitation permissions and filters private asks. I used the Crew CLI to install the package and verified a private handoff in three separate Crew sessions. [App manifest](app.json)
+
 ## License
 
 Released under the [MIT License](LICENSE).
