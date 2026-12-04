@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Run tests on source save",
+      "description": "Runs the Vitest suite once (npm test) when the agent saves a .ts or .tsx file under src/.",
+      "trigger": "PostFileSave",
+      "matcher": "src[\\\\/].*\\.(ts|tsx)$",
+      "action": { "type": "command", "command": "npm test" },
+      "timeout": 120
+    }
+  ]
+}

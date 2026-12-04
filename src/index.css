@@ -1,0 +1,27 @@
+.haunted-switchboard {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  line-height: 1.45;
+
+  --display-font: Georgia, 'Times New Roman', serif;
+  --mono-font: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --surface: #15111c;
+  --surface-muted: #21192b;
+  --text: #f4eaf3;
+  --text-muted: #cabacf;
+  --accent: #f0c786;
+  --accent-ghost: #d9b4ff;
+  --border: #4f3d5a;
+
+  container-type: inline-size;
+  min-height: 100%;
+  background: radial-gradient(ellipse at 51% 0, #2e1d33, #0f0c15 47rem);
+  color: var(--text);
+}
+
+.haunted-switchboard,
+.haunted-switchboard *,
+.haunted-switchboard *::before,
+.haunted-switchboard *::after {
+  box-sizing: border-box;
+}

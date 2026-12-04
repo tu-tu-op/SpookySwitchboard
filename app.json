@@ -1,0 +1,26 @@
+{
+  "name": "haunted-switchboard",
+  "displayName": "Haunted Switchboard",
+  "description": "A coworking board for upcoming tasks, quick help requests, and available teammates.",
+  "version": "0.1.0",
+  "minKiroCrewVersion": "0.14.1",
+  "backend": {
+    "hooks": {
+      "routes": "backend.routes:register_routes"
+    }
+  },
+  "permissions": {
+    "api": ["/api/apps/haunted-switchboard/board"]
+  },
+  "credentialMasks": ["board/"],
+  "ui": {
+    "entry": "dist/index.mjs",
+    "pages": [
+      {
+        "route": "/apps/haunted-switchboard",
+        "label": "Haunted Switchboard",
+        "icon": "Cable"
+      }
+    ]
+  }
+}
